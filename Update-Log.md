@@ -1,7 +1,7 @@
 # Update Log
 
 ### 1.3.1 (17/10/2021)
-* Rewrote the help command to feature pages
+* Rewrote the e!help command to feature pages
 * Added new image manipulation commands: e!grind, e!valk, e!jamie
 * Upgraded discord.js version from v12 to v13 and node.js version from 12 to 16
 
