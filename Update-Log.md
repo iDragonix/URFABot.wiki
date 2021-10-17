@@ -1,5 +1,3 @@
-# Update Log
-
 ### 1.3.1 (17/10/2021)
 * Rewrote the e!help command to feature pages
 * Added new image manipulation commands: e!grind, e!valk, e!jamie
