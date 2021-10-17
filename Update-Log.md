@@ -5,6 +5,7 @@
 * Fixed grammar typos in the error messages
 * Fixed e!details command still checking for owned team property which has been removed
 * Fixed e!stats command interpreting 0 value as empty, causing the bot to not send the stats embed
+* e!wta10 and e!excertus now support image URLs
 
 ### 1.3.1 (17/10/2021)
 * Rewrote the e!help command to feature pages
