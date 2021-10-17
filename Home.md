@@ -1,0 +1,3 @@
+# EFF Bot Documentation
+
+WIP
