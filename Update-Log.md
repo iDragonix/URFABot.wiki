@@ -14,7 +14,6 @@
 
 ### 1.3 (16/10/2021)
 * Added first image manipulation commands: e!wta10, e!excertus, e!pann
-> * e!wta10 and e!excertus don't support image URLs yet, while e!pann and later commands do. This will be fixed shortly.
 * Fixed an issue with e!stats where team's ID would be displayed rather than team's name.
 
 ### 1.2.3 (13/10/2021)
