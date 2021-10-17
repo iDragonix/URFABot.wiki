@@ -1,3 +1,7 @@
+### 1.3.2 (17/10/2021)
+* Fixed compatibility issues caused by updating discord.js version to v13
+* New embed system, allowing easier modification of basic error/warning embeds across all scripts and cutting down amount of lines of code
+
 ### 1.3.1 (17/10/2021)
 * Rewrote the e!help command to feature pages
 * Added new image manipulation commands: e!grind, e!valk, e!jamie
