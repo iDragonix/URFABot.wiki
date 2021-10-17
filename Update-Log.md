@@ -3,6 +3,7 @@
 * New embed system, allowing easier modification of basic error/warning embeds across all scripts and cutting down amount of lines of code
 * Fixed auto-reaction to messages system
 * Fixed grammar typos in the error messages
+* Fixed e!details command still checking for owned team property which has been removed
 
 ### 1.3.1 (17/10/2021)
 * Rewrote the e!help command to feature pages
