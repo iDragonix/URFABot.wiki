@@ -1,0 +1,24 @@
+# Update Log
+
+### 1.3.1 (17/10/2021)
+* Rewrote the help command to feature pages
+* Added new image manipulation commands: e!grind, e!valk, e!jamie
+* Upgraded discord.js version from v12 to v13 and node.js version from 12 to 16
+
+### 1.3 (16/10/2021)
+* Added first image manipulation commands: e!wta10, e!excertus, e!pann
+> * e!wta10 and e!excertus don't support image URLs yet, while e!pann and later commands do. This will be fixed shortly.
+* Fixed an issue with e!stats where team's ID would be displayed rather than team's name.
+
+### 1.2.3 (13/10/2021)
+* Updated team names once again
+* Updated server.js to properly handle update requests sent after player leaves a game
+
+### 1.2.2 (24/09/2021)
+* Updated team names
+
+### 1.2.1 (09/09/2021)
+* Bug fixes to the e!change command
+
+### 1.2 (20/08/2021)
+* Initial release after rebranding the bot.
