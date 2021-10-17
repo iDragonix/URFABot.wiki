@@ -1,3 +1,10 @@
+### 1.3.3 (18/10/2021)
+* Readded the leaderboard command, removed split into MainGame and UTG/ETG leaderboards
+* Removed excessive data from the bot's database
+* Fixed internal e!change functions referencing to removed permissions, causing an error
+* Changed e!help embed colour from old yellow (currently used in warning embeds) to bronze
+* Attempted to fix pagination package removing itself every time version number is changed (but failed)
+
 ### 1.3.2 (17/10/2021)
 * Fixed compatibility issues caused by updating discord.js version to v13
 * New embed system, allowing easier modification of basic error/warning embeds across all scripts and cutting down amount of lines of code
