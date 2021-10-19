@@ -1,3 +1,7 @@
+### 1.3.4 (19/10/2021)
+* Added missing dimes/tackles/saves leaderboards
+* Started working on rewriting e!teaminfo command which somehow managed to break few hours after 1.3.3 update and none of the fixes worked
+
 ### 1.3.3 (18/10/2021)
 * Readded the leaderboard command, removed split into MainGame and UTG/ETG leaderboards
 * Removed excessive data from the bot's database
