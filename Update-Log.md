@@ -10,7 +10,7 @@
 * Attempted to fix pagination package removing itself every time version number is changed (but failed)
 
 ### 1.3.2 (17/10/2021)
-* Fixed compatibility issues caused by updating discord.js version to v13
+* Fixed compatibility issues caused by updating discord.js and mongoose
 * New embed system, allowing easier modification of basic error/warning embeds across all scripts and cutting down amount of lines of code
 * Fixed auto-reaction to messages system
 * Fixed grammar typos in the error messages
@@ -21,7 +21,7 @@
 ### 1.3.1 (17/10/2021)
 * Rewrote the e!help command to feature pages
 * Added new image manipulation commands: e!grind, e!valk, e!jamie
-* Upgraded discord.js version from v12 to v13 and node.js version from 12 to 16
+* Upgraded discord.js version from v12 to v13, node.js version from 12.x to 16.x and mongoose version from 5.x to 6.x
 
 ### 1.3 (16/10/2021)
 * Added first image manipulation commands: e!wta10, e!excertus, e!pann
