@@ -1,3 +1,10 @@
+### 1.4 (3/11/2021)
+* EFF Bot is once again URFA Bot
+* Changed prefix from e! to u!
+* Stats have turned into an array instead of being 5 separate values in the database
+* Fixed u!teaminfo command
+* Discord.js pagination package doesn't remove itself after changing version number anymore
+
 ### 1.3.4 (19/10/2021)
 * Added missing dimes/tackles/saves leaderboards
 * Started working on rewriting e!teaminfo command which somehow managed to break few hours after 1.3.3 update and none of the fixes worked
