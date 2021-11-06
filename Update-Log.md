@@ -6,6 +6,7 @@
 * Changed prefix from e! to u!
 * Stats have turned into an array instead of being 5 separate values in the database for efficiency
 * Fixed u!teaminfo command
+* Fixed bot's status
 * Discord.js pagination package doesn't remove itself after changing version number anymore
 * Removed u!jamie and u!excertus command (they were more EFF specific)
 
@@ -49,4 +50,51 @@
 * Bug fixes to the e!change command
 
 ### 1.2 (20/08/2021)
-* Initial release after rebranding the bot.
+* Initial release after rebranding the bot from URFA Bot to EFF Bot.
+* Teams now use IDs rather than names so it's easier to change team's name once it rebrands.
+* Removed noblox.js package from commands in which it was not needed anymore.
+
+### 1.1.4 (28/07/2021)
+* Bot logs don't randomly show up "undefined" for the database changes anymore
+* Pre-1.1 bot has been stripped off ranking commands, and has been turned into a bot which can be invited by anyone to their server.
+
+### 1.1.3 (24/07/2021)
+* Updated altcheck command - the usernames are now spaced properly, added amount of friends, improved handling of banned players, looking up a player by his previous name returns the current name
+* Time in stats command is now shown in days, hours and minutes rather than just hours and minutes.
+
+### 1.1.2 (16/07/2021)
+* Updated team names
+* Added playtime category to leaderboard
+
+### 1.1.1 (9/07/2021)
+* Added commands and fixes which did not make it to launch day.
+
+### 1.1 (8/07/2021)
+* Full overhaul of the bot
+* The bot uses a MongoDB database rather than storing information in Roblox groups. This allows to track player's team even if they leave the URFA group, also the bot is able to know which players own second careers, who is suspended etc.
+
+### 1.0 (22/04/2021)
+* SG Restart: all cards have been removed, currency has been reset, a team of card makers has been hired to rework the cards from ground up.
+
+### 0.9 (7/04/2021)
+* Soccer Guru test version: the bot now has a claim command which generates random card and stores it in a database
+* Added a test currency system
+
+### 0.5 (30/01/2021)
+* Added altcheck command, which displays account age, amount of followers and previous usernames.
+
+### 0.0.4 (9/09/2020)
+* Attempted to add altcheck command which did not work at all so the work on it has been scrapped.
+
+### 0.0.3 (8/09/2020)
+* There's now a confirmation prompt before ranking a player, the prompt also shows how many players will the rank have after the ranking operation.
+* Rank commands have been merged into one command which accepts division as an argument
+* Removed rank ID from success embed
+
+### 0.0.2 (5/09/2020)
+* Added support for multiple groups in separate commands
+* Added commands which check how many players are in roles of main group and Division 1 group
+
+### 0.0.1 (5/09/2020)
+* ALPHA release, based on open source Qbot from devforum
+* For now, the bot can rank players only in the main group.
