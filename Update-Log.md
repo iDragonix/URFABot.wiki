@@ -1,3 +1,6 @@
+### 1.4.1 (6/11/2021)
+* Leaderboards aren't messed up anymore after the stats array update and they should show correct data now
+
 ### 1.4 (3/11/2021)
 * EFF Bot is once again URFA Bot
 * Changed prefix from e! to u!
