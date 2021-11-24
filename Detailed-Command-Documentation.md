@@ -1,6 +1,6 @@
 # League Management Commands
 
-## e!altcheck {username}
+## u!altcheck {username}
 
 Runs a basic alt-check on given username.
 
@@ -12,7 +12,7 @@ Runs a basic alt-check on given username.
 
 WIP
 
-## e!change {username} {action} {value}
+## u!change {username} {action} {value}
 
 Changes selected property of player to a given value in the EFF database.
 
