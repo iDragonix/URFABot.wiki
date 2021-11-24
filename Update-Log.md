@@ -1,3 +1,13 @@
+### 1.5 (In Progress)
+* Conversion of the bot's codebase to support slash commands. It requires a hard, intensive work which might take weeks.
+
+### 1.4.3 (21/11/2021)
+* Added u!skrub command
+
+### 1.4.2 (15/11/2021)
+* Updated team names once again
+* Added APIs so the bot can process GET requests sent by Kohl's Admin in the Roblox places.
+
 ### 1.4.1 (6/11/2021)
 * Leaderboards aren't messed up anymore after the stats array update and they should show correct data now
 
