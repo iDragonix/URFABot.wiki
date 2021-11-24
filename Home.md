@@ -1,3 +1,3 @@
-# EFF Bot Documentation
+# URFA Bot Documentation
 
-WIP
+WIP, meanwhile check the bot changelog on the right!
