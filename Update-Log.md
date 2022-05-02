@@ -1,5 +1,20 @@
-### 1.5 (In Progress)
-* Conversion of the bot's codebase to support slash commands. It requires a hard, intensive work which might take weeks.
+### 2.0 (2/05/2022)
+* All commands have been converted to slash commands
+* New command handler
+* Added "Live HoF" to the leaderboard command
+* Removed ability to view "None" in teaminfo command (and hang the bot)
+* Removed the referee list endpoints as they were not reliable enough
+* Combined a bunch of fields in the details command
+* Updated the staff list
+* Fixed altcheck command
+* Removed help command (as slash commands provide enough details)
+* Fixed avatar thumbnails which disappeared as roblox suddenly removed image endpoints used by the bot from their site
+
+### 1.4.5 (3/02/2022)
+* Updated team names
+
+### 1.4.4 (23/01/2022)
+* Fixed bugs causing extreme lag and latency issues
 
 ### 1.4.3 (21/11/2021)
 * Added u!skrub command
