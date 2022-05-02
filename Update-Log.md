@@ -9,6 +9,7 @@
 * Fixed altcheck command
 * Removed help command (as slash commands provide enough details)
 * Fixed avatar thumbnails which disappeared as roblox suddenly removed image endpoints used by the bot from their site
+* Added amount of groups to the altcheck command
 
 ### 1.4.5 (3/02/2022)
 * Updated team names
@@ -102,7 +103,7 @@
 * SG Restart: all cards have been removed, currency has been reset, a team of card makers has been hired to rework the cards from ground up.
 
 ### 0.9 (7/04/2021)
-* Soccer Guru test version: the bot now has a claim command which generates random card and stores it in a database
+* Soccer Guru test version: the bot now has a claim command which generates a random card and stores it in a database
 * Added a test currency system
 
 ### 0.5 (30/01/2021)
