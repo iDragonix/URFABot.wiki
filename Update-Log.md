@@ -9,7 +9,7 @@
 * Fixed altcheck command
 * Removed help command (as slash commands provide enough details)
 * Fixed avatar thumbnails which disappeared as roblox suddenly removed image endpoints used by the bot from their site
-* Added amount of groups to the altcheck command
+* Added amount of groups and inventory open/closed check to the altcheck command
 * Added a temporary solution to prevent crashing the bot by trying to rank a player without a database entry (the bot would still provide buttons to rank the player when they shouldn't be given at such case)
 
 ### 1.4.5 (3/02/2022)
